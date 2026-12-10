@@ -17,6 +17,7 @@ npm run preview
 ## Before publishing
 - Replace `your.email@example.com` in `src/main.jsx` with the correct email.
 - Replace LinkedIn and Behance links with the designer's actual profile URLs.
+- Add Chandrakanth's portrait as `public/images/profile.jpg` (the circular hero portrait slot falls back to an `AC` monogram until the photo is added).
 - Replace the three temporary Unsplash images with actual project photography.
 - Update project names, year, category, descriptions and case-study content with verified project details.
 - Add process images, sketches, material tests, prototypes and final product shots to each case study.
