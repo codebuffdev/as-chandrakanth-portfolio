@@ -37,3 +37,9 @@ The project descriptions and images are starter placeholders because detailed pr
 - Refined the portfolio into a more editorial, art-directed layout with stronger typography, layered portrait treatment, a material-led visual interlude, richer project presentation, and more deliberate spacing.
 - Added responsive material imagery tiles and refined hover/focus states.
 - The material images remain visual references; replace them with original project photography before presenting them as case-study work.
+
+
+## Project case-study experience
+- Project cards now open an immersive, responsive case-study view rather than a compact popup.
+- The case-study view provides an overview, a four-stage process timeline, outcome/reflection sections, in-page navigation, Escape-to-close, and background scroll locking.
+- All prompts are intentionally editorial placeholders. Replace them with Chandrakanth's verified project brief, research, process, images and outcomes; no project facts have been invented.
