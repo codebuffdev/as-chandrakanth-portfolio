@@ -98,6 +98,20 @@ function App() {
         <p className="material-caption">A visual vocabulary in progress — guided by the character of materials, the intelligence of making and the context an object belongs to.</p>
       </section>
 
+<section className="process-gallery section-pad" id="process-gallery">
+  <div className="gallery-heading">
+    <div><span className="eyebrow">A CLOSER LOOK / MATERIAL &amp; PROCESS</span><h2>From first mark<br/>to <em>finished form.</em></h2></div>
+    <p>Design is built through looking, testing, making and refining. This gallery is a framework for documenting that journey with original project images.</p>
+  </div>
+  <div className="process-mosaic">
+    <figure className="process-frame process-frame-main"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&amp;fit=crop&amp;w=1400&amp;q=88" alt="Craft and material visual reference"/><figcaption><span>01 / MATERIAL STUDY</span><b>Touch, texture &amp; character</b></figcaption></figure>
+    <figure className="process-frame process-frame-sketch"><img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Sketching and creative process visual reference"/><figcaption><span>02 / EARLY EXPLORATION</span><b>Ideas taking shape</b></figcaption></figure>
+    <figure className="process-frame process-frame-detail"><img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Natural material detail visual reference"/><figcaption><span>03 / MATERIAL DETAIL</span><b>Evidence of making</b></figcaption></figure>
+    <figure className="process-frame process-frame-form"><img src="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Object form and product visual reference"/><figcaption><span>04 / FORM &amp; FUNCTION</span><b>Purpose made visible</b></figcaption></figure>
+  </div>
+  <p className="gallery-disclaimer">IMAGE REFERENCES ONLY — replace with Chandrakanth's own sketches, prototypes, material tests and final product photographs before publication.</p>
+</section>
+
       <section className="work-section section-pad" id="work">
         <div className="section-heading">
           <div><span className="eyebrow">01 / SELECTED WORK</span><h2>Ideas shaped<br/><em>into objects.</em></h2></div>
@@ -105,7 +119,7 @@ function App() {
         </div>
         <div className="filter-row" aria-label="Filter projects">{filters.map(f => <button key={f} onClick={() => setActive(f)} className={active === f ? 'filter active' : 'filter'}>{f}</button>)}</div>
         <div className="project-grid">{visible.map((p, i) => <ProjectCard key={p.id} project={p} index={i} onOpen={setSelected}/>)}</div>
-        <div className="work-foot"><span>SHOWING {String(visible.length).padStart(2, '0')} PROJECTS</span><span>PROCESS OVER PERFECTION <Plus size={13}/></span></div>
+        <div className="work-foot"><span>SHOWING {String(visible.length).padStart(2, '0')} PROJECTS</span><span>PROCESS OVER PERFECTION <Plus size={13}/></span><button className="print-portfolio" onClick={() => window.print()}><ArrowUpRight size={13}/> PRINT / SAVE PDF</button></div>
       </section>
 
       <section className="about-section section-pad" id="about">
