@@ -88,6 +88,16 @@ function App() {
         <div className="manifesto-mark">✳</div>
       </section>
 
+      <section className="material-section section-pad" aria-label="Material-led design themes">
+        <div className="material-heading"><span className="eyebrow">A MATERIAL-LED PRACTICE</span><span className="material-index">FORM / TEXTURE / ORIGIN</span></div>
+        <div className="material-grid">
+          <article className="material-tile material-tile-large"><img src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1100&q=85" alt="Natural material and crafted object study" loading="lazy"/><span className="material-label">01 — HAND &amp; CRAFT</span></article>
+          <article className="material-tile"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=85" alt="Warm, natural interior material palette" loading="lazy"/><span className="material-label">02 — RESOURCE &amp; CARE</span></article>
+          <article className="material-tile material-tile-low"><img src="https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=900&q=85" alt="Earthy textures and material forms" loading="lazy"/><span className="material-label">03 — PLACE &amp; MEMORY</span></article>
+        </div>
+        <p className="material-caption">A visual vocabulary in progress — guided by the character of materials, the intelligence of making and the context an object belongs to.</p>
+      </section>
+
       <section className="work-section section-pad" id="work">
         <div className="section-heading">
           <div><span className="eyebrow">01 / SELECTED WORK</span><h2>Ideas shaped<br/><em>into objects.</em></h2></div>

@@ -31,3 +31,9 @@ npm run preview
 - Contact section and responsive mobile navigation
 
 The project descriptions and images are starter placeholders because detailed project briefs and original project assets were not included with the reference ZIP. No specific project outcomes or achievements have been invented.
+
+
+## Visual refinement
+- Refined the portfolio into a more editorial, art-directed layout with stronger typography, layered portrait treatment, a material-led visual interlude, richer project presentation, and more deliberate spacing.
+- Added responsive material imagery tiles and refined hover/focus states.
+- The material images remain visual references; replace them with original project photography before presenting them as case-study work.
