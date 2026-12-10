@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { ArrowDownRight, ArrowUpRight, MoveUpRight, Menu, X, Plus, Leaf, Hammer, Mountain } from 'lucide-react';
 import './styles.css';
@@ -49,6 +49,20 @@ function App() {
   const filters = ['All', 'Craft', 'Sustainable design', 'Material studies'];
   const visible = active === 'All' ? projects : projects.filter(p => p.category === active);
   const closeMenu = () => setMenuOpen(false);
+
+  useEffect(() => {
+    if (!selected) return;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = event => {
+      if (event.key === 'Escape') setSelected(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [selected]);
 
   return <div className="site-shell">
     <header className="topbar">
@@ -143,7 +157,29 @@ function App() {
 
     <footer className="footer section-pad"><a className="wordmark" href="#top">AC<span>®</span></a><span>AS CHANDRAKANTH · INDUSTRIAL DESIGN · © 2026</span><a href="#top">BACK TO TOP ↑</a></footer>
 
-    {selected && <div className="modal-backdrop" onClick={() => setSelected(null)}><article className="project-modal" onClick={e => e.stopPropagation()}><button className="modal-close" onClick={() => setSelected(null)} aria-label="Close project"><X/></button><div className="modal-image"><img src={selected.image} alt="Project visual"/></div><div className="modal-content"><span className="eyebrow">PROJECT {selected.id} / {selected.year} · {selected.category.toUpperCase()}</span><h2>{selected.title}</h2><p className="modal-type">{selected.type}</p><p>{selected.description}</p><div className="modal-placeholder"><span>CASE STUDY CONTENT TO ADD</span><p>Add the actual project brief, research, sketches, process photographs, prototypes, material details and final outcomes here. The current images are visual placeholders, not documentation of your work.</p></div></div></article></div>}
+    {selected && <div className="case-backdrop" onClick={() => setSelected(null)}>
+      <article className="case-study" role="dialog" aria-modal="true" aria-labelledby="case-title" onClick={event => event.stopPropagation()}>
+        <div className="case-topbar"><span className="eyebrow">SELECTED WORK / {selected.id} OF 03</span><button className="case-close" onClick={() => setSelected(null)} aria-label="Close case study"><X size={19}/><span>CLOSE</span></button></div>
+        <div className="case-hero">
+          <div className="case-hero-copy"><span className="case-status"><i/> CASE STUDY IN PROGRESS</span><p className="eyebrow">{selected.category.toUpperCase()} · {selected.year}</p><h2 id="case-title">{selected.title}</h2><p>{selected.type}</p></div>
+          <div className="case-hero-image"><img src={selected.image} alt="Temporary visual reference — replace with project photography"/><span>VISUAL REFERENCE — NOT PROJECT DOCUMENTATION</span></div>
+        </div>
+        <div className="case-body">
+          <aside className="case-index"><span>IN THIS PROJECT</span><a href="#case-overview">01 / Overview</a><a href="#case-process">02 / Process</a><a href="#case-outcome">03 / Outcome</a><span className="case-index-note">A story shaped by<br/>research, material<br/>and making.</span></aside>
+          <div className="case-main">
+            <section className="case-section" id="case-overview"><span className="eyebrow">01 / THE STARTING POINT</span><h3>Every object begins<br/>with a <em>question.</em></h3><p className="case-intro">{selected.description}</p><div className="case-prompt"><span>PROJECT BRIEF</span><p>Add the real-world context, user or community, problem to solve, project constraints and the question that guided this work.</p></div></section>
+            <section className="case-section" id="case-process"><span className="eyebrow">02 / THE MAKING</span><h3>Thinking through<br/><em>the process.</em></h3><div className="case-timeline">
+              <div><span>01</span><section><h4>Observe &amp; research</h4><p>Document field observations, references, conversations, material research and early insights.</p></section></div>
+              <div><span>02</span><section><h4>Explore &amp; experiment</h4><p>Add sketches, form studies, material tests, alternatives and the reasoning behind design decisions.</p></section></div>
+              <div><span>03</span><section><h4>Prototype &amp; refine</h4><p>Show mock-ups, prototypes, testing, feedback and the iterations that moved the work forward.</p></section></div>
+              <div><span>04</span><section><h4>Make &amp; evaluate</h4><p>Present the final object, making details, use context and what you learned from the outcome.</p></section></div>
+            </div></section>
+            <section className="case-section" id="case-outcome"><span className="eyebrow">03 / THE RESULT</span><h3>An outcome with<br/><em>intention.</em></h3><div className="case-outcome-grid"><div><span>FINAL OUTCOME</span><p>Add final product photographs, dimensions, materials, construction details and how the object is used.</p></div><div><span>REFLECTION</span><p>Explain what worked, what changed, what you would improve and the project's learnings or measured impact.</p></div></div></section>
+            <div className="case-endnote"><span>THE STORY IS YOURS TO TELL.</span><span>AS CHANDRAKANTH / INDUSTRIAL DESIGN</span></div>
+          </div>
+        </div>
+      </article>
+    </div>}
   </div>;
 }
 
