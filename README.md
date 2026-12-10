@@ -37,3 +37,11 @@ The project descriptions and images are starter placeholders because detailed pr
 - Refined the portfolio into a more editorial, art-directed layout with stronger typography, layered portrait treatment, a material-led visual interlude, richer project presentation, and more deliberate spacing.
 - Added responsive material imagery tiles and refined hover/focus states.
 - The material images remain visual references; replace them with original project photography before presenting them as case-study work.
+
+
+## Process gallery and print-ready portfolio
+- Added a visual process gallery for material studies, early exploration, material details and form/function.
+- Added responsive editorial image composition and clear image-reference disclaimers.
+- Added a Print / Save PDF action using the browser's print dialog, with dedicated print styles for an A4-friendly portfolio export.
+- The gallery currently uses visual reference photography. Replace it with original, permission-cleared project images before presenting it as Chandrakanth's work.
+- The browser print action exports the current website content; it is not a separately typeset or curated PDF document.
