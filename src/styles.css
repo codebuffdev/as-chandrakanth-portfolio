@@ -46,3 +46,69 @@ button:focus-visible,a:focus-visible{outline:2px solid var(--clay);outline-offse
   .about-grid{padding:25px 0!important}.approach-grid{gap:8px!important}.approach-card{min-height:180px!important;padding:14px!important}
   a{color:inherit!important;text-decoration:none!important}
 }
+
+
+/* Color refresh: brighter, warmer and more expressive */
+:root{
+  --paper:#f7f2e8;
+  --paper-deep:#e9dfcc;
+  --ink:#26352d;
+  --muted:#716f61;
+  --line:#d2c5ae;
+  --clay:#b65f3e;
+  --olive:#71836b;
+}
+body{background:var(--paper);color:var(--ink)}
+.topbar{background:rgba(247,242,232,.93)}
+.top-note,.eyebrow,.hero-kicker,.contact-kicker{color:#817663}
+.nav a{color:#405247}
+.nav a span{color:#b49b79}
+.nav a:hover,.email-link:hover,.social-links a:hover{color:var(--clay)}
+.dot{background:var(--clay);box-shadow:0 0 0 4px rgba(182,95,62,.15)}
+.hero h1 em,.section-heading h2 em,.about-grid h2 em,.contact-section h2 em,.manifesto p em,.gallery-heading h2 em{color:var(--clay)}
+.profile-photo{background:radial-gradient(circle at 35% 30%,#fff8e9,#dfc9a9);box-shadow:0 0 0 9px rgba(214,154,54,.13),0 0 0 10px var(--line)}
+.profile-fallback{color:var(--clay)}
+.manifesto{background:#eadfc9}
+.manifesto-mark{color:#c18a3d}
+.material-tile,.project-image,.modal-image,.process-frame{background:#d8c6a8}
+.material-tile img,.project-image img,.process-frame img{filter:saturate(.82) contrast(1.01)}
+.material-tile:hover img,.project-card:hover .project-image img,.project-card:focus-visible .project-image img,.process-frame:hover img{filter:saturate(1.05) contrast(1.02)}
+.work-section{background:#fbf8f1}
+.filter{border-color:#cbbca4;color:#686858}
+.filter.active,.filter:hover{background:var(--ink);color:#fff8eb;border-color:var(--ink)}
+.project-open{background:#f7f2e8;color:var(--ink)}
+.project-card:hover .project-open{background:#d99a42;color:#26352d}
+.project-meta h3{color:#26352d}
+.about-section{background:#e4e8dc}
+.about-stamp{border-color:#a9b49f;color:#65745f}
+.about-stamp b{color:var(--clay)}
+.about-copy p{color:#626b5d}
+.education{border-color:#c1cbb8}
+.approach-card{border-color:#d0c4ae;background:rgba(255,255,255,.22)}
+.approach-card:hover{background:#f0e5d2}
+.approach-icon{border-color:#c8b99f;color:var(--clay)}
+.approach-number{color:#a08a68}
+.approach-card p{color:#687063}
+.process-gallery{background:#eee5d5}
+.gallery-heading>p{color:#6f6c5e}
+.gallery-disclaimer{color:#897d69}
+.print-portfolio{border-color:#c6b79f}
+.print-portfolio:hover{background:var(--ink);color:#fff8eb}
+.contact-section{background:#263c32}
+.contact-section:before{border-color:rgba(241,222,183,.2);box-shadow:0 0 0 22px rgba(241,222,183,.04),0 0 0 45px rgba(241,222,183,.025)}
+.contact-kicker{color:#d5c8ad}
+.contact-section h2 em{color:#e0a24d}
+.contact-bottom{border-color:#52665a}
+.contact-bottom .eyebrow,.email-note{color:#c2b89f}
+.email-link{color:#fff8eb}
+.social-links a{color:#ded4bf}
+.footer>span{color:#827d6f}
+.footer>a:last-child{color:#657064}
+.modal-backdrop{background:rgba(27,43,35,.84)}
+.project-modal,.modal-close{background:var(--paper)}
+.modal-placeholder span{color:var(--clay)}
+button:focus-visible,a:focus-visible{outline-color:#d99a42}
+@media print{
+  :root{--paper:#fff;--ink:#222}
+  .manifesto,.work-section,.about-section,.process-gallery{background:#fff!important}
+}
