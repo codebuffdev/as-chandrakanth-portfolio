@@ -66,7 +66,14 @@ function App() {
     <main id="top">
       <section className="hero section-pad">
         <div className="hero-kicker"><span className="dot"/> DESIGNING WITH MATERIAL & MEANING <span className="hero-year">M.DES · IIT HYDERABAD</span></div>
-        <h1>Objects with<br/><em>a sense of place.</em></h1>
+        <div className="hero-stage">
+          <h1>Objects with<br/><em>a sense of place.</em></h1>
+          <div className="profile-photo" aria-label="Profile photograph of AS Chandrakanth">
+            <img src="/images/profile.jpg" alt="AS Chandrakanth" onError={(event) => { event.currentTarget.style.display = 'none'; }} />
+            <span className="profile-fallback">AC</span>
+            <span className="profile-caption">THE DESIGNER</span>
+          </div>
+        </div>
         <div className="hero-bottom">
           <p className="hero-intro">I’m <strong>AS Chandrakanth</strong> — an industrial designer exploring the meeting point of craft, material, people and the natural world.</p>
           <a className="round-link" href="#work" aria-label="Scroll to selected work"><ArrowDownRight size={25}/></a>
